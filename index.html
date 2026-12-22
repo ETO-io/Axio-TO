@@ -7,37 +7,37 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Axio ТО">
-  <meta name="theme-color" content="#0b0d11">
+  <meta name="theme-color" content="#0a0c10">
   <meta name="format-detection" content="telephone=no">
-  <title>Axio ТО — v3.2 Verified</title>
+  <title>Axio ТО — v3.3 Verified Fix</title>
   <link id="apple-touch-icon" rel="apple-touch-icon" sizes="180x180" href="">
   <link id="favicon-link" rel="icon" type="image/png" href="">
 
   <style>
     /* =========================================================
-       1. DESIGN TOKENS — STUDIO CARBON EDITION
+       1. DESIGN TOKENS — OBSIDIAN CARBON + SMOKED GLASS
        ========================================================= */
     :root {
-      --bg-0: #0b0d11;
-      --bg-1: #0f1218;
-      --surface: rgba(22, 26, 34, 0.82);
-      --surface-solid: #161a22;
-      --surface-elevated: rgba(30, 35, 46, 0.92);
+      --bg-0: #0a0c10;
+      --bg-1: #0e1117;
+      --surface: rgba(20, 24, 32, 0.84);
+      --surface-solid: #141820;
+      --surface-elevated: rgba(28, 33, 44, 0.94);
       --border: rgba(255, 255, 255, 0.08);
       --border-top: rgba(255, 255, 255, 0.14);
 
-      /* Dynamic UI Accent Tokens (Copper-Orange default) */
-      --accent: #f97316;
-      --accent-2: #ea580c;
-      --accent-text: #fb923c;
-      --accent-soft: rgba(249, 115, 22, 0.14);
-      --accent-border: rgba(249, 115, 22, 0.38);
-      --accent-glow: rgba(249, 115, 22, 0.28);
-      --accent-ink: #120903;
+      /* Dynamic UI Accent Tokens (Copper-Orange default #e87a38) */
+      --accent: #e87a38;
+      --accent-2: #d46522;
+      --accent-text: #f59b62;
+      --accent-soft: rgba(232, 122, 56, 0.15);
+      --accent-border: rgba(232, 122, 56, 0.40);
+      --accent-glow: rgba(232, 122, 56, 0.28);
+      --accent-ink: #140a03;
 
       --text-main: #f4f6f9;
       --text-sec: #9aa3b2;
-      --text-muted: #677080;
+      --text-muted: #687282;
 
       --ok: #22c55e;
       --ok-bg: rgba(34, 197, 94, 0.13);
@@ -45,8 +45,8 @@
       --soon-bg: rgba(245, 158, 11, 0.14);
       --overdue: #ef4444;
       --overdue-bg: rgba(239, 68, 68, 0.14);
-      --unset: #677080;
-      --unset-bg: rgba(103, 112, 128, 0.16);
+      --unset: #687282;
+      --unset-bg: rgba(104, 114, 130, 0.16);
 
       --r-xl: 22px;
       --r-lg: 18px;
@@ -67,7 +67,7 @@
     html, body {
       background-color: var(--bg-0);
       background-image:
-        radial-gradient(ellipse 90% 45% at 50% 0%, var(--accent-soft) 0%, transparent 60%),
+        radial-gradient(ellipse 92% 45% at 50% 0%, var(--accent-soft) 0%, transparent 60%),
         linear-gradient(180deg, var(--bg-0) 0%, var(--bg-1) 100%);
       background-attachment: fixed;
       color: var(--text-main);
@@ -80,7 +80,7 @@
     }
 
     body {
-      padding-bottom: calc(96px + var(--safe-bottom));
+      padding-bottom: calc(116px + var(--safe-bottom));
     }
 
     body.modal-open {
@@ -130,7 +130,7 @@
       border: 1px solid var(--border);
       border-top-color: var(--border-top);
       border-radius: var(--r-lg);
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.05);
     }
 
     /* =========================================================
@@ -140,7 +140,7 @@
       position: relative;
       overflow: hidden;
       border-radius: var(--r-xl);
-      background: radial-gradient(ellipse 95% 58% at 50% 18%, var(--accent-soft) 0%, rgba(22, 26, 34, 0.94) 54%, rgba(11, 13, 17, 0.98) 100%);
+      background: radial-gradient(ellipse 95% 58% at 50% 18%, var(--accent-soft) 0%, rgba(20, 24, 32, 0.94) 54%, rgba(10, 12, 16, 0.98) 100%);
       border: 1px solid var(--border);
       border-top-color: var(--accent-border);
       padding: 14px 14px 16px;
@@ -162,7 +162,7 @@
       align-items: center;
       padding: 4px 9px;
       border-radius: 999px;
-      background: rgba(11, 13, 17, 0.72);
+      background: rgba(10, 12, 16, 0.72);
       border: 1px solid rgba(255, 255, 255, 0.1);
       color: var(--text-sec);
       font-size: 10.5px;
@@ -187,7 +187,7 @@
       height: 30px;
       padding: 0 10px;
       border-radius: 999px;
-      background: rgba(11, 13, 17, 0.76);
+      background: rgba(10, 12, 16, 0.76);
       -webkit-backdrop-filter: blur(12px);
       backdrop-filter: blur(12px);
       border: 1px solid rgba(255, 255, 255, 0.12);
@@ -197,9 +197,7 @@
       transition: transform 0.12s ease, border-color 0.15s ease;
     }
 
-    .stage-pill:active {
-      transform: scale(0.95);
-    }
+    .stage-pill:active { transform: scale(0.95); }
 
     .stage-pill.active-pill {
       background: var(--accent-soft);
@@ -265,7 +263,7 @@
       height: 196px;
       border-radius: 16px;
       overflow: hidden;
-      background: #0b0d11;
+      background: #0a0c10;
       border: 1px solid rgba(255, 255, 255, 0.1);
       z-index: 2;
       margin-top: 6px;
@@ -282,8 +280,8 @@
       inset: 0;
       pointer-events: none;
       background:
-        radial-gradient(ellipse 85% 75% at 50% 48%, transparent 50%, rgba(11, 13, 17, 0.7) 100%),
-        linear-gradient(180deg, rgba(11, 13, 17, 0.25) 0%, transparent 25%, transparent 72%, rgba(11, 13, 17, 0.84) 100%);
+        radial-gradient(ellipse 85% 75% at 50% 48%, transparent 50%, rgba(10, 12, 16, 0.7) 100%),
+        linear-gradient(180deg, rgba(10, 12, 16, 0.25) 0%, transparent 25%, transparent 72%, rgba(10, 12, 16, 0.84) 100%);
     }
 
     .car-photo-fit-badge {
@@ -292,7 +290,7 @@
       right: 8px;
       padding: 4px 10px;
       border-radius: 999px;
-      background: rgba(11, 13, 17, 0.78);
+      background: rgba(10, 12, 16, 0.78);
       -webkit-backdrop-filter: blur(10px);
       backdrop-filter: blur(10px);
       border: 1px solid rgba(255, 255, 255, 0.16);
@@ -313,7 +311,7 @@
       color: var(--text-main);
     }
 
-    /* Quick Passport Chips inside Hero / below title */
+    /* Quick Passport Chips */
     .quick-chips-row {
       display: flex;
       gap: 7px;
@@ -323,9 +321,7 @@
       padding-bottom: 2px;
     }
 
-    .quick-chips-row::-webkit-scrollbar {
-      display: none;
-    }
+    .quick-chips-row::-webkit-scrollbar { display: none; }
 
     .spec-chip {
       display: inline-flex;
@@ -333,7 +329,7 @@
       gap: 5px;
       padding: 6px 10px;
       border-radius: 10px;
-      background: rgba(11, 13, 17, 0.68);
+      background: rgba(10, 12, 16, 0.68);
       border: 1px solid rgba(255, 255, 255, 0.09);
       font-size: 12px;
       white-space: nowrap;
@@ -345,28 +341,12 @@
       background: var(--accent-soft);
     }
 
-    .spec-chip-k {
-      color: var(--text-muted);
-      font-weight: 500;
-    }
+    .spec-chip-k { color: var(--text-muted); font-weight: 500; }
+    .spec-chip-v { color: var(--text-main); font-weight: 600; }
 
-    .spec-chip-v {
-      color: var(--text-main);
-      font-weight: 600;
-    }
-
-    .spec-chip.warn-soon {
-      background: var(--soon-bg);
-      border-color: rgba(245, 158, 11, 0.38);
-    }
-
+    .spec-chip.warn-soon { background: var(--soon-bg); border-color: rgba(245, 158, 11, 0.38); }
     .spec-chip.warn-soon .spec-chip-v { color: var(--soon); }
-
-    .spec-chip.warn-overdue {
-      background: var(--overdue-bg);
-      border-color: rgba(239, 68, 68, 0.42);
-    }
-
+    .spec-chip.warn-overdue { background: var(--overdue-bg); border-color: rgba(239, 68, 68, 0.42); }
     .spec-chip.warn-overdue .spec-chip-v { color: var(--overdue); }
 
     /* Odometer Block */
@@ -406,7 +386,7 @@
     }
 
     .telemetry-tile {
-      background: rgba(11, 13, 17, 0.62);
+      background: rgba(10, 12, 16, 0.62);
       border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 14px;
       padding: 10px 6px;
@@ -419,18 +399,8 @@
       border-color: var(--accent-border);
     }
 
-    .telemetry-num {
-      font-size: 20px;
-      font-weight: 800;
-      line-height: 1.1;
-    }
-
-    .telemetry-lbl {
-      font-size: 11px;
-      color: var(--text-sec);
-      margin-top: 3px;
-      font-weight: 600;
-    }
+    .telemetry-num { font-size: 20px; font-weight: 800; line-height: 1.1; }
+    .telemetry-lbl { font-size: 11px; color: var(--text-sec); margin-top: 3px; font-weight: 600; }
 
     /* Passport Expandable Card */
     .passport-card {
@@ -445,17 +415,8 @@
       gap: 8px;
     }
 
-    .passport-title {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--text-main);
-    }
-
-    .passport-btns {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
+    .passport-title { font-size: 13px; font-weight: 700; color: var(--text-main); }
+    .passport-btns { display: flex; align-items: center; gap: 6px; }
 
     .btn-mini-glass {
       height: 30px;
@@ -487,14 +448,13 @@
     }
 
     .p-cell {
-      background: rgba(11, 13, 17, 0.6);
+      background: rgba(10, 12, 16, 0.6);
       border: 1px solid rgba(255, 255, 255, 0.07);
       border-radius: 11px;
       padding: 8px 10px;
       min-width: 0;
     }
 
-    .p-cell.full { grid-column: 1 / -1; }
     .p-cell.copyable { cursor: pointer; }
     .p-cell.copyable:active { border-color: var(--accent-border); }
 
@@ -725,7 +685,7 @@
     .progress-track {
       width: 100%;
       height: 6px;
-      background: rgba(11, 13, 17, 0.85);
+      background: rgba(10, 12, 16, 0.85);
       border-radius: 999px;
       overflow: hidden;
       margin-top: 7px;
@@ -760,7 +720,7 @@
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      background: rgba(11, 13, 17, 0.72);
+      background: rgba(10, 12, 16, 0.72);
       border: 1px solid rgba(255, 255, 255, 0.08);
       padding: 3px 8px;
       border-radius: 7px;
@@ -801,7 +761,7 @@
       width: 44px;
       height: 44px;
       flex-shrink: 0;
-      background: rgba(11, 13, 17, 0.65);
+      background: rgba(10, 12, 16, 0.65);
       border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 12px;
       color: var(--text-sec);
@@ -819,7 +779,7 @@
       min-height: 32px;
       padding: 0 10px;
       border-radius: 8px;
-      background: rgba(11, 13, 17, 0.78);
+      background: rgba(10, 12, 16, 0.78);
       border: 1px solid var(--accent-border);
       color: var(--accent-text);
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -908,7 +868,7 @@
     }
 
     .ref-spec-item {
-      background: rgba(11, 13, 17, 0.62);
+      background: rgba(10, 12, 16, 0.62);
       border: 1px solid rgba(255, 255, 255, 0.06);
       border-radius: 10px;
       padding: 7px 9px;
@@ -929,7 +889,7 @@
     }
 
     .version-banner {
-      background: linear-gradient(135deg, var(--accent-soft) 0%, rgba(22, 26, 34, 0.92) 100%);
+      background: linear-gradient(135deg, var(--accent-soft) 0%, rgba(20, 24, 32, 0.92) 100%);
       border: 1px solid var(--accent-border);
       border-radius: var(--r-md);
       padding: 13px 14px;
@@ -953,7 +913,7 @@
     .memory-bar {
       width: 100%;
       height: 6px;
-      background: #0b0d11;
+      background: #0a0c10;
       border-radius: 999px;
       overflow: hidden;
       margin-top: 8px;
@@ -1006,7 +966,7 @@
     .tab-bar {
       max-width: 456px;
       margin: 0 auto;
-      background: rgba(18, 21, 28, 0.9);
+      background: rgba(16, 19, 26, 0.92);
       -webkit-backdrop-filter: blur(24px);
       backdrop-filter: blur(24px);
       border: 1px solid rgba(255, 255, 255, 0.11);
@@ -1044,7 +1004,7 @@
     }
 
     /* =========================================================
-       8. iOS BOTTOM SHEET MODALS
+       8. iOS BOTTOM SHEET MODALS & INFO BANNERS
        ========================================================= */
     .modal-backdrop {
       position: fixed;
@@ -1062,12 +1022,12 @@
     .modal-sheet {
       width: 100%;
       max-width: 480px;
-      max-height: 91vh;
+      max-height: 92vh;
       overflow-y: auto;
-      background: #141820;
+      background: #131720;
       border-top: 1px solid var(--accent-border);
       border-radius: 24px 24px 0 0;
-      padding: 12px 16px calc(22px + var(--safe-bottom));
+      padding: 12px 16px calc(24px + var(--safe-bottom));
       animation: sheetUp 0.22s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
@@ -1101,13 +1061,39 @@
       flex-shrink: 0;
     }
 
+    .info-banner {
+      background: rgba(10, 12, 16, 0.72);
+      border: 1px solid var(--accent-border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      font-size: 12.5px;
+      color: var(--text-sec);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .info-banner strong {
+      color: var(--text-main);
+    }
+
+    .highlight-box {
+      background: rgba(10, 12, 16, 0.55);
+      border: 1px solid var(--accent-border);
+      border-radius: 14px;
+      padding: 12px;
+      margin: 12px 0;
+    }
+
     .form-section-title {
       font-size: 11px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.7px;
       color: var(--accent-text);
-      margin: 16px 0 8px;
+      margin: 14px 0 8px;
       padding-bottom: 5px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
@@ -1126,7 +1112,7 @@
     .form-input {
       width: 100%;
       min-height: 44px;
-      background: #0b0d11;
+      background: #0a0c10;
       border: 1px solid rgba(255, 255, 255, 0.12);
       border-radius: 12px;
       padding: 10px 12px;
@@ -1137,6 +1123,32 @@
 
     .form-input:focus { border-color: var(--accent); }
     textarea.form-input { min-height: 74px; resize: vertical; }
+
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: 11px;
+      background: rgba(10, 12, 16, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      margin-bottom: 12px;
+      cursor: pointer;
+    }
+
+    .checkbox-row input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      margin-top: 1px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .checkbox-row span {
+      font-size: 12.5px;
+      color: var(--text-sec);
+      line-height: 1.35;
+    }
 
     .quick-chips {
       display: flex;
@@ -1189,7 +1201,7 @@
 
     /* Color & Accent Pickers */
     .car-preview-box {
-      background: radial-gradient(circle at 50% 45%, var(--accent-soft) 0%, #0b0d11 78%);
+      background: radial-gradient(circle at 50% 45%, var(--accent-soft) 0%, #0a0c10 78%);
       border: 1px solid rgba(255, 255, 255, 0.09);
       border-radius: 16px;
       padding: 10px 12px 8px;
@@ -1217,7 +1229,7 @@
     .swatch-btn.active {
       border-color: #ffffff;
       transform: scale(1.12);
-      box-shadow: 0 0 0 2px #141820, 0 0 0 4px var(--accent);
+      box-shadow: 0 0 0 2px #131720, 0 0 0 4px var(--accent);
     }
 
     .custom-color-wrap {
@@ -1227,7 +1239,7 @@
       height: 36px;
       padding: 0 11px;
       border-radius: 999px;
-      background: #0b0d11;
+      background: #0a0c10;
       border: 1px solid rgba(255, 255, 255, 0.14);
       font-size: 12px;
       color: var(--text-sec);
@@ -1256,7 +1268,7 @@
       gap: 10px;
       padding: 11px 12px;
       border-radius: 13px;
-      background: #0b0d11;
+      background: #0a0c10;
       border: 1px solid rgba(255, 255, 255, 0.09);
       text-align: left;
       transition: all 0.14s ease;
@@ -1275,35 +1287,24 @@
       border: 2px solid rgba(255, 255, 255, 0.25);
     }
 
-    .accent-name {
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--text-main);
-      line-height: 1.2;
-    }
-
-    .accent-hex {
-      font-size: 10.5px;
-      color: var(--text-muted);
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      margin-top: 2px;
-    }
+    .accent-name { font-size: 12.5px; font-weight: 600; color: var(--text-main); line-height: 1.2; }
+    .accent-hex { font-size: 10.5px; color: var(--text-muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; margin-top: 2px; }
 
     /* Toast */
     .toast {
       position: fixed;
-      bottom: calc(86px + var(--safe-bottom));
+      bottom: calc(90px + var(--safe-bottom));
       left: 50%;
       transform: translateX(-50%);
       z-index: 200;
-      background: rgba(22, 26, 34, 0.96);
+      background: rgba(20, 24, 32, 0.96);
       border: 1px solid var(--accent-border);
       color: var(--text-main);
       padding: 10px 16px;
       border-radius: 999px;
       font-size: 13px;
       font-weight: 600;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.6);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.65);
       white-space: nowrap;
       max-width: 92vw;
       overflow: hidden;
@@ -1321,9 +1322,7 @@
 
     <!-- ==================== TAB 1: ТО ==================== -->
     <section id="view-to">
-      <!-- Centered 3D Studio Showroom Card -->
       <header class="hero-card">
-        <!-- Top Action Bar: Badge + EXACTLY 3 buttons (Цвет, Акцент, Фото) -->
         <div class="showroom-top-bar">
           <div id="hero-badge" class="model-badge">2009 · 4WD · NZE144</div>
           <div class="stage-actions">
@@ -1342,7 +1341,6 @@
           </div>
         </div>
 
-        <!-- Centered 3D Car or Uploaded Real Photo -->
         <div class="showroom-stage">
           <div class="stage-softbox"></div>
           <div id="stage-aura" class="stage-aura"></div>
@@ -1358,10 +1356,8 @@
           <h1 class="hero-title">Toyota Corolla Axio</h1>
         </div>
 
-        <!-- Quick Passport Info Chips -->
         <div id="hero-quick-chips" class="quick-chips-row"></div>
 
-        <!-- Odometer Block -->
         <div class="odo-block">
           <div>
             <div class="odo-caption">Общий пробег</div>
@@ -1373,11 +1369,10 @@
           </button>
         </div>
 
-        <!-- 3 Status Counter Tiles -->
         <div id="telemetry-grid" class="telemetry-grid"></div>
       </header>
 
-      <!-- Car Passport Accordion Card -->
+      <!-- Passport Accordion -->
       <section class="glass-card passport-card">
         <div class="passport-top">
           <span class="passport-title">Паспорт авто</span>
@@ -1394,7 +1389,7 @@
         <div id="passport-details-grid" class="passport-grid hidden"></div>
       </section>
 
-      <!-- Maintenance Filters & Add Button -->
+      <!-- Filters & Add -->
       <div class="controls-row">
         <div class="filter-group" id="to-filters">
           <button type="button" class="filter-pill active" data-action="filter-to" data-id="all">Все</button>
@@ -1407,7 +1402,6 @@
         </button>
       </div>
 
-      <!-- Maintenance Cards List -->
       <div id="to-list" class="cards-stack"></div>
     </section>
 
@@ -1476,10 +1470,10 @@
 
       <div class="version-banner">
         <div>
-          <div style="font-size:15px; font-weight:800; color:var(--text-main);">Axio ТО · v3.2 Verified</div>
+          <div style="font-size:14.5px; font-weight:800; color:var(--text-main);">Версия 3.3 · Исправлен учёт дат и пробега</div>
           <div style="font-size:12px; color:var(--text-sec); margin-top:2px;">100% офлайн · iPhone 14 Pro Max</div>
         </div>
-        <span class="version-pill">v3.2</span>
+        <span class="version-pill">v3.3</span>
       </div>
 
       <div class="stats-grid">
@@ -1511,7 +1505,7 @@
         <div class="action-stack">
           <button type="button" class="btn-accent" data-action="export-backup">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
-            Экспорт бэкапа (.json)
+            Экспорт JSON
           </button>
 
           <button type="button" class="btn-secondary" data-action="copy-backup">
@@ -1521,7 +1515,7 @@
 
           <label class="btn-secondary" style="cursor:pointer;">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-            Импорт из файла (.json)
+            Импорт JSON из файла
             <input id="input-import-file" type="file" accept=".json,application/json" class="hidden">
           </label>
 
@@ -1581,7 +1575,7 @@
       <form id="form-odo">
         <div class="form-group">
           <label class="form-label" for="input-odo">Пробег (км)</label>
-          <input id="input-odo" type="number" inputmode="numeric" min="0" step="1" required class="form-input tabular" style="font-size:24px; font-weight:800;">
+          <input id="input-odo" type="text" inputmode="numeric" required class="form-input tabular" style="font-size:24px; font-weight:800;" placeholder="150 116">
           <div id="odo-warn" style="font-size:12px; color:var(--soon); margin-top:6px; min-height:16px;"></div>
         </div>
         <div class="quick-chips">
@@ -1647,8 +1641,8 @@
         <label class="form-label">Произвольный цвет акцента</label>
         <div style="display:flex; align-items:center; gap:10px;">
           <label class="custom-color-wrap" style="flex:1; height:44px; padding:0 14px; justify-content:space-between;">
-            <span id="accent-custom-label" style="font-weight:600;">#F97316</span>
-            <input id="input-accent-custom" type="color" value="#f97316" style="width:28px; height:28px;">
+            <span id="accent-custom-label" style="font-weight:600;">#E87A38</span>
+            <input id="input-accent-custom" type="color" value="#e87a38" style="width:28px; height:28px;">
           </label>
           <button type="button" class="btn-secondary" data-action="reset-accent">Сброс</button>
         </div>
@@ -1785,7 +1779,7 @@
     </div>
   </div>
 
-  <!-- ==================== MODAL: ВНЕСТИ ЗАМЕНУ / ИСТОРИЯ ==================== -->
+  <!-- ==================== MODAL: ВНЕСТИ ЗАМЕНУ / РЕДАКТИРОВАТЬ ЗАПИСЬ ИСТОРИИ ==================== -->
   <div id="modal-service" class="modal-backdrop hidden">
     <div class="modal-sheet">
       <div class="sheet-handle"></div>
@@ -1798,6 +1792,12 @@
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
       </div>
+
+      <!-- Previous record banner -->
+      <div id="srv-prev-banner" class="info-banner hidden">
+        <span id="srv-prev-text"></span>
+      </div>
+
       <form id="form-service">
         <input type="hidden" id="srv-item-id">
         <input type="hidden" id="srv-history-id">
@@ -1809,14 +1809,26 @@
 
         <div class="form-row-2">
           <div class="form-group">
-            <label class="form-label" for="srv-date">Дата *</label>
+            <label class="form-label" for="srv-date">Дата замены *</label>
             <input id="srv-date" type="date" required class="form-input">
           </div>
           <div class="form-group">
-            <label class="form-label" for="srv-mileage">Пробег (км) *</label>
-            <input id="srv-mileage" type="number" inputmode="numeric" min="0" step="1" required class="form-input tabular">
+            <label class="form-label" for="srv-mileage">Пробег (км)</label>
+            <input id="srv-mileage" type="text" inputmode="numeric" class="form-input tabular" placeholder="Напр. 149 700">
           </div>
         </div>
+
+        <!-- Quick date buttons -->
+        <div id="srv-quick-dates" class="quick-chips">
+          <button type="button" class="chip-btn" data-action="srv-set-today">Сегодня</button>
+          <button type="button" id="btn-srv-prev-date" class="chip-btn hidden" data-action="srv-set-prev-date">Предыдущая дата</button>
+        </div>
+
+        <label id="srv-update-odo-wrap" class="checkbox-row">
+          <input id="srv-update-odo" type="checkbox" checked>
+          <span>Обновить общий пробег авто, если указан больше текущего</span>
+        </label>
+
         <div class="form-row-2">
           <div class="form-group">
             <label class="form-label" for="srv-brand">Бренд / деталь</label>
@@ -1829,7 +1841,7 @@
         </div>
         <div class="form-group">
           <label class="form-label" for="srv-cost">Стоимость (₽)</label>
-          <input id="srv-cost" type="number" inputmode="numeric" min="0" step="1" class="form-input tabular" placeholder="Необязательно">
+          <input id="srv-cost" type="text" inputmode="numeric" class="form-input tabular" placeholder="Необязательно">
         </div>
         <div class="form-group">
           <label class="form-label" for="srv-note">Комментарий</label>
@@ -1843,14 +1855,14 @@
     </div>
   </div>
 
-  <!-- ==================== MODAL: ПУНКТ ТО ==================== -->
+  <!-- ==================== MODAL: РЕДАКТИРОВАТЬ / ДОБАВИТЬ ПУНКТ ТО ==================== -->
   <div id="modal-item" class="modal-backdrop hidden">
     <div class="modal-sheet">
       <div class="sheet-handle"></div>
       <div class="sheet-head">
         <div>
           <div id="itm-modal-title" class="sheet-title">Добавить пункт ТО</div>
-          <div class="sheet-sub">Интервалы и последняя замена</div>
+          <div class="sheet-sub">Настройки узла и исправление последней замены</div>
         </div>
         <button type="button" class="btn-close-sheet" data-action="close-modal" data-id="modal-item">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6L6 18M6 6l12 12"/></svg>
@@ -1865,23 +1877,34 @@
         <div class="form-row-2">
           <div class="form-group">
             <label class="form-label" for="itm-km">Интервал (км)</label>
-            <input id="itm-km" type="number" inputmode="numeric" min="0" step="100" class="form-input tabular" placeholder="40000">
+            <input id="itm-km" type="text" inputmode="numeric" class="form-input tabular" placeholder="40 000">
           </div>
           <div class="form-group">
             <label class="form-label" for="itm-months">Интервал (мес.)</label>
-            <input id="itm-months" type="number" inputmode="numeric" min="0" step="1" class="form-input tabular" placeholder="24">
+            <input id="itm-months" type="text" inputmode="numeric" class="form-input tabular" placeholder="24">
           </div>
         </div>
-        <div class="form-row-2">
-          <div class="form-group">
-            <label class="form-label" for="itm-last-date">Дата посл. замены</label>
-            <input id="itm-last-date" type="date" class="form-input">
-          </div>
-          <div class="form-group">
-            <label class="form-label" for="itm-last-km">Пробег посл. замены</label>
-            <input id="itm-last-km" type="number" inputmode="numeric" min="0" step="1" class="form-input tabular" placeholder="Необязательно">
+
+        <!-- Dedicated block to edit lastDate & lastKm directly -->
+        <div class="highlight-box">
+          <div class="form-section-title" style="margin-top:0; border-bottom:none; padding-bottom:2px;">Последняя замена (исправить дату и пробег)</div>
+          <div class="form-row-2">
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="form-label" for="itm-last-date">Дата замены</label>
+              <input id="itm-last-date" type="date" class="form-input">
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="form-label" for="itm-last-km">Пробег (км)</label>
+              <input id="itm-last-km" type="text" inputmode="numeric" class="form-input tabular" placeholder="Не указан">
+            </div>
           </div>
         </div>
+
+        <div class="form-group">
+          <label class="form-label" for="itm-notes">Заметка к узлу</label>
+          <textarea id="itm-notes" class="form-input" style="min-height:60px;" placeholder="Спецификация, объём, нюансы..."></textarea>
+        </div>
+
         <div class="sheet-actions">
           <button type="button" id="btn-delete-item" class="btn-danger hidden" style="flex:0.7;" data-action="delete-item">Удалить</button>
           <button type="button" class="btn-secondary" data-action="close-modal" data-id="modal-item">Отмена</button>
@@ -1976,7 +1999,7 @@
       </div>
       <form id="form-paste-json">
         <div class="form-group">
-          <textarea id="input-paste-json" class="form-input" style="min-height:150px; font-family:ui-monospace, monospace; font-size:13px;" placeholder='{"version":"3.2", ...}' required></textarea>
+          <textarea id="input-paste-json" class="form-input" style="min-height:150px; font-family:ui-monospace, monospace; font-size:13px;" placeholder='{"version":"3.3", ...}' required></textarea>
         </div>
         <div class="sheet-actions">
           <button type="button" class="btn-secondary" data-action="close-modal" data-id="modal-paste-json">Отмена</button>
@@ -2006,15 +2029,152 @@
     (function () {
       'use strict';
 
-      const STORAGE_KEY = 'axio_to_v32_state';
+      const STORAGE_KEY = 'axio_to_v33_state';
       const LEGACY_KEYS = [
-        'axio_to_v31_state', 'axio_to_v3_state', 'axio_to_v3', 'axio_to_v3_studio',
-        'axio_to_v21_state', 'axio_to_v21', 'axio_to_v21_data',
-        'axio_to_v2_state', 'axio_to_v2', 'axio_to_state', 'axio_to_data', 'axio_tracker_v1'
+        'axio_to_v32_state', 'axio_to_v31_state', 'axio_to_v30_state', 'axio_to_v3_state',
+        'axio_to_v21_state', 'axio_to_v2_state', 'axio_to_state', 'axio_to_data', 'axio_tracker_v1'
       ];
 
       // =========================================================
-      // 1. PRESETS & DEFAULT DATA
+      // 1. STRICT UNIQUE ID GENERATOR & CLEAN PARSERS
+      // =========================================================
+      let _uidCounter = 0;
+      function uid(prefix) {
+        _uidCounter += 1;
+        return String(prefix || 'id') + '_' + Date.now() + '_' + _uidCounter + '_' + Math.random().toString(36).slice(2, 7);
+      }
+
+      // Strips spaces, dots, commas, letters -> returns integer or null if empty
+      function parseCleanInt(raw) {
+        if (raw === null || raw === undefined) return null;
+        const digits = String(raw).replace(/\D/g, '');
+        if (!digits) return null;
+        const num = parseInt(digits, 10);
+        return Number.isFinite(num) ? num : null;
+      }
+
+      function esc(str) {
+        if (str === null || str === undefined) return '';
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function fmtNum(val) {
+        const n = parseCleanInt(val);
+        if (n === null) return '0';
+        return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+      }
+
+      // =========================================================
+      // 2. LOCAL DATE FUNCTIONS (NO toISOString(), SAFE FOR iOS)
+      // =========================================================
+      function getTodayLocalISO() {
+        const d = new Date();
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, '0');
+        const day = String(d.getDate()).padStart(2, '0');
+        return y + '-' + m + '-' + day;
+      }
+
+      // Accepts 'YYYY-MM-DD' or 'DD.MM.YYYY' -> returns strictly 'YYYY-MM-DD' or ''
+      function normalizeDateToISO(raw) {
+        if (!raw || typeof raw !== 'string') return '';
+        const s = raw.trim();
+        if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
+        const ruMatch = s.match(/^(\d{2})\.(\d{2})\.(\d{4})$/);
+        if (ruMatch) {
+          return ruMatch[3] + '-' + ruMatch[2] + '-' + ruMatch[1];
+        }
+        const isoPrefix = s.match(/^(\d{4}-\d{2}-\d{2})/);
+        if (isoPrefix) return isoPrefix[1];
+        return '';
+      }
+
+      function parseISODateLocal(iso) {
+        const clean = normalizeDateToISO(iso);
+        if (!clean) return null;
+        const parts = clean.split('-');
+        const y = parseInt(parts[0], 10);
+        const m = parseInt(parts[1], 10);
+        const d = parseInt(parts[2], 10);
+        if (!Number.isFinite(y) || !Number.isFinite(m) || !Number.isFinite(d)) return null;
+        const dt = new Date(y, m - 1, d);
+        if (isNaN(dt.getTime())) return null;
+        return dt;
+      }
+
+      function formatDateRu(iso) {
+        const dt = parseISODateLocal(iso);
+        if (!dt) return '';
+        const dd = String(dt.getDate()).padStart(2, '0');
+        const mm = String(dt.getMonth() + 1).padStart(2, '0');
+        return dd + '.' + mm + '.' + dt.getFullYear();
+      }
+
+      function addMonthsLocal(iso, months) {
+        const dt = parseISODateLocal(iso);
+        if (!dt || !Number.isFinite(months)) return null;
+        return new Date(dt.getFullYear(), dt.getMonth() + months, dt.getDate());
+      }
+
+      function daysUntilDateLocal(targetDate) {
+        if (!targetDate || isNaN(targetDate.getTime())) return null;
+        const now = new Date();
+        const t0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        const t1 = new Date(targetDate.getFullYear(), targetDate.getMonth(), targetDate.getDate());
+        return Math.round((t1.getTime() - t0.getTime()) / 86400000);
+      }
+
+      function fmtTimeDelta(days) {
+        const abs = Math.abs(days || 0);
+        if (abs >= 45) return Math.round(abs / 30.4375) + ' мес.';
+        return abs + ' дн.';
+      }
+
+      function blurActiveInput() {
+        try {
+          if (document.activeElement && typeof document.activeElement.blur === 'function') {
+            document.activeElement.blur();
+          }
+        } catch (e) {}
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          el.classList.add('hidden');
+        }, 3000);
+      }
+
+      function copyText(text, label) {
+        if (!text) return;
+        const ta = document.createElement('textarea');
+        ta.value = String(text);
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(label || 'Скопировано!');
+        } catch (e) {
+          showToast('Не удалось скопировать');
+        }
+        document.body.removeChild(ta);
+      }
+
+      // =========================================================
+      // 3. PRESETS & DEFAULT DATA
       // =========================================================
       const CAR_COLORS = [
         { name: 'Серебристый 1F7', hex: '#c4cbd4' },
@@ -2028,9 +2188,9 @@
       ];
 
       const ACCENT_THEMES = [
-        { name: 'Медный оранжевый', hex: '#f97316' },
+        { name: 'Медный оранжевый', hex: '#e87a38' },
+        { name: 'Изумрудный', hex: '#22c55e' },
         { name: 'Стальной синий', hex: '#3b82f6' },
-        { name: 'Изумрудный', hex: '#10b981' },
         { name: 'Карминный красный', hex: '#ef4444' },
         { name: 'Титановый серебр.', hex: '#94a3b8' },
         { name: 'Бирюзовый циан', hex: '#06b6d4' },
@@ -2091,19 +2251,19 @@
 
       function createDefaultItems() {
         return [
-          { id: 'oil_change', name: 'Замена масла ДВС', intervalKm: 5000, intervalMonths: 6, lastDate: '', lastKm: null },
-          { id: 'oil_filter', name: 'Масляный фильтр', intervalKm: 5000, intervalMonths: 6, lastDate: '', lastKm: null },
-          { id: 'engine_filter', name: 'Фильтр ДВС (воздушный)', intervalKm: 10000, intervalMonths: 12, lastDate: '', lastKm: null },
-          { id: 'cabin_filter', name: 'Фильтр салона', intervalKm: 10000, intervalMonths: 12, lastDate: '', lastKm: null },
-          { id: 'cvt_fluid', name: 'Масло вариатора CVT', intervalKm: 40000, intervalMonths: 36, lastDate: '', lastKm: null },
-          { id: 'cvt_filter', name: 'Фильтр вариатора CVT', intervalKm: 40000, intervalMonths: 36, lastDate: '', lastKm: null },
-          { id: 'diff_oil', name: 'Масло в раздатке и заднем редукторе', intervalKm: 40000, intervalMonths: 36, lastDate: '', lastKm: null },
-          { id: 'brake_fluid', name: 'Тормозная жидкость', intervalKm: 40000, intervalMonths: 24, lastDate: '', lastKm: null },
-          { id: 'antifreeze', name: 'Антифриз', intervalKm: 60000, intervalMonths: 48, lastDate: '', lastKm: null },
-          { id: 'front_pads', name: 'Тормозные колодки передние', intervalKm: 30000, intervalMonths: 36, lastDate: '', lastKm: null },
-          { id: 'front_arms', name: 'Передние рычаги', intervalKm: 60000, intervalMonths: 48, lastDate: '', lastKm: null },
-          { id: 'alignment', name: 'Сход-развал', intervalKm: 20000, intervalMonths: 12, lastDate: '', lastKm: null },
-          { id: 'spark_plugs', name: 'Свечи зажигания', intervalKm: 60000, intervalMonths: 48, lastDate: '', lastKm: null }
+          { id: 'oil_change', name: 'Замена масла ДВС', intervalKm: 5000, intervalMonths: 6, lastDate: '', lastKm: null, notes: '' },
+          { id: 'oil_filter', name: 'Масляный фильтр', intervalKm: 5000, intervalMonths: 6, lastDate: '', lastKm: null, notes: '' },
+          { id: 'engine_filter', name: 'Фильтр ДВС (воздушный)', intervalKm: 10000, intervalMonths: 12, lastDate: '', lastKm: null, notes: '' },
+          { id: 'cabin_filter', name: 'Фильтр салона', intervalKm: 10000, intervalMonths: 12, lastDate: '', lastKm: null, notes: '' },
+          { id: 'cvt_fluid', name: 'Масло вариатора CVT', intervalKm: 40000, intervalMonths: 36, lastDate: '', lastKm: null, notes: '' },
+          { id: 'cvt_filter', name: 'Фильтр вариатора CVT', intervalKm: 40000, intervalMonths: 36, lastDate: '', lastKm: null, notes: '' },
+          { id: 'diff_oil', name: 'Масло в раздатке и заднем редукторе', intervalKm: 40000, intervalMonths: 36, lastDate: '', lastKm: null, notes: '' },
+          { id: 'brake_fluid', name: 'Тормозная жидкость', intervalKm: 40000, intervalMonths: 24, lastDate: '', lastKm: null, notes: '' },
+          { id: 'antifreeze', name: 'Антифриз', intervalKm: 60000, intervalMonths: 48, lastDate: '', lastKm: null, notes: '' },
+          { id: 'front_pads', name: 'Тормозные колодки передние', intervalKm: 30000, intervalMonths: 36, lastDate: '', lastKm: null, notes: '' },
+          { id: 'front_arms', name: 'Передние рычаги', intervalKm: 60000, intervalMonths: 48, lastDate: '', lastKm: null, notes: '' },
+          { id: 'alignment', name: 'Сход-развал', intervalKm: 20000, intervalMonths: 12, lastDate: '', lastKm: null, notes: '' },
+          { id: 'spark_plugs', name: 'Свечи зажигания', intervalKm: 60000, intervalMonths: 48, lastDate: '', lastKm: null, notes: '' }
         ];
       }
 
@@ -2177,9 +2337,7 @@
             name: 'Фильтр масляный',
             brand: 'Toyota OEM / VIC',
             article: '90915-10003 / VIC C-110',
-            specs: [
-              { k: 'Тип', v: 'Резьбовой' }
-            ],
+            specs: [{ k: 'Тип', v: 'Резьбовой' }],
             notes: ''
           },
           {
@@ -2188,9 +2346,7 @@
             name: 'Свечи зажигания',
             brand: 'Denso',
             article: 'FK16HR11',
-            specs: [
-              { k: 'Тип', v: 'Иридиевые' }
-            ],
+            specs: [{ k: 'Тип', v: 'Иридиевые' }],
             notes: ''
           }
         ];
@@ -2198,11 +2354,11 @@
 
       function createFreshState() {
         return {
-          version: '3.2',
+          version: '3.3',
           odometer: 150116,
           carColor: '#c4cbd4',
           carColorName: 'Серебристый 1F7',
-          accentColor: '#f97316',
+          accentColor: '#e87a38',
           carPhoto: null,
           carPhotoFit: 'cover',
           passport: createDefaultPassport(),
@@ -2226,111 +2382,191 @@
       };
 
       // =========================================================
-      // 2. SAFE UTILITIES (ESCAPING, NUMBERS, SAFARI DATES)
+      // 4. SANITIZE STATE (STRICT UNIQUE IDs, DEEP CLONE, CLEAN DATES/KM)
       // =========================================================
-      function esc(str) {
-        if (str === null || str === undefined) return '';
-        return String(str)
-          .replace(/&/g, '&amp;')
-          .replace(/</g, '&lt;')
-          .replace(/>/g, '&gt;')
-          .replace(/"/g, '&quot;')
-          .replace(/'/g, '&#39;');
-      }
+      function sanitizeState(raw) {
+        const fresh = createFreshState();
+        if (!raw || typeof raw !== 'object') return fresh;
 
-      function uid(prefix) {
-        return prefix + '_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6);
-      }
-
-      function safeNum(val, fallback) {
-        const n = Number(val);
-        return Number.isFinite(n) ? n : (fallback || 0);
-      }
-
-      function fmtNum(val) {
-        const n = Math.max(0, Math.round(safeNum(val, 0)));
-        return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
-      }
-
-      function todayISO() {
-        const d = new Date();
-        return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
-      }
-
-      // Safe Safari YYYY-MM-DD parser (never relies on new Date(str))
-      function parseISODate(iso) {
-        if (!iso || typeof iso !== 'string') return null;
-        const parts = iso.split('-');
-        if (parts.length !== 3) return null;
-        const y = parseInt(parts[0], 10);
-        const m = parseInt(parts[1], 10);
-        const d = parseInt(parts[2], 10);
-        if (!Number.isFinite(y) || !Number.isFinite(m) || !Number.isFinite(d)) return null;
-        const dt = new Date(y, m - 1, d);
-        if (isNaN(dt.getTime())) return null;
-        return dt;
-      }
-
-      function addMonthsSafe(iso, months) {
-        const dt = parseISODate(iso);
-        if (!dt || !Number.isFinite(months)) return null;
-        return new Date(dt.getFullYear(), dt.getMonth() + months, dt.getDate());
-      }
-
-      function daysUntilDate(targetDate) {
-        if (!targetDate || isNaN(targetDate.getTime())) return null;
-        const now = new Date();
-        const t0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-        const t1 = new Date(targetDate.getFullYear(), targetDate.getMonth(), targetDate.getDate());
-        return Math.round((t1.getTime() - t0.getTime()) / 86400000);
-      }
-
-      function fmtDateRU(iso) {
-        const dt = parseISODate(iso);
-        if (!dt) return '';
-        const dd = String(dt.getDate()).padStart(2, '0');
-        const mm = String(dt.getMonth() + 1).padStart(2, '0');
-        return dd + '.' + mm + '.' + dt.getFullYear();
-      }
-
-      function fmtTimeDelta(days) {
-        const abs = Math.abs(safeNum(days, 0));
-        if (abs >= 45) return Math.round(abs / 30.4375) + ' мес.';
-        return abs + ' дн.';
-      }
-
-      let toastTimer = null;
-      function showToast(msg) {
-        const el = document.getElementById('toast');
-        if (!el) return;
-        el.textContent = msg;
-        el.classList.remove('hidden');
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(function () {
-          el.classList.add('hidden');
-        }, 2500);
-      }
-
-      function copyText(text, label) {
-        if (!text) return;
-        const ta = document.createElement('textarea');
-        ta.value = String(text);
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.focus();
-        ta.select();
+        let cloned;
         try {
-          document.execCommand('copy');
-          showToast(label || 'Скопировано!');
+          cloned = JSON.parse(JSON.stringify(raw));
         } catch (e) {
-          showToast('Не удалось скопировать');
+          return fresh;
         }
-        document.body.removeChild(ta);
+
+        const src = (cloned.data && typeof cloned.data === 'object') ? cloned.data : cloned;
+
+        const odoParsed = parseCleanInt(src.odometer !== undefined ? src.odometer : src.mileage);
+        fresh.odometer = odoParsed !== null ? odoParsed : fresh.odometer;
+
+        if (typeof src.carColor === 'string' && /^#[0-9a-fA-F]{6}$/.test(src.carColor)) {
+          fresh.carColor = src.carColor;
+        } else if (src.vehicle && typeof src.vehicle.colorHex === 'string') {
+          fresh.carColor = src.vehicle.colorHex;
+        }
+        if (typeof src.carColorName === 'string' && src.carColorName) {
+          fresh.carColorName = src.carColorName;
+        } else if (src.vehicle && src.vehicle.colorName) {
+          fresh.carColorName = src.vehicle.colorName;
+        }
+
+        const ac = src.accentColor || src.accentHex;
+        if (typeof ac === 'string' && /^#[0-9a-fA-F]{6}$/.test(ac)) {
+          fresh.accentColor = ac;
+        }
+
+        if (typeof src.carPhoto === 'string' && src.carPhoto.indexOf('data:image/') === 0) {
+          fresh.carPhoto = src.carPhoto;
+        }
+        fresh.carPhotoFit = src.carPhotoFit === 'contain' ? 'contain' : 'cover';
+
+        const srcPass = src.passport || src.vehicle || {};
+        fresh.passport = {
+          frame: srcPass.frame !== undefined ? String(srcPass.frame) : fresh.passport.frame,
+          vin: srcPass.vin !== undefined ? String(srcPass.vin) : '',
+          plate: srcPass.plate !== undefined ? String(srcPass.plate) : '',
+          engine: srcPass.engine !== undefined ? String(srcPass.engine) : fresh.passport.engine,
+          trans: srcPass.trans !== undefined ? String(srcPass.trans) : fresh.passport.trans,
+          tireSize: srcPass.tireSize !== undefined ? String(srcPass.tireSize) : fresh.passport.tireSize,
+          tirePressure: srcPass.tirePressure !== undefined ? String(srcPass.tirePressure) : fresh.passport.tirePressure,
+          battery: srcPass.battery !== undefined ? String(srcPass.battery) : fresh.passport.battery,
+          osago: normalizeDateToISO(srcPass.osago || srcPass.osagoExp || ''),
+          tank: srcPass.tank || srcPass.fuel || fresh.passport.tank,
+          customFields: Array.isArray(srcPass.customFields) ? srcPass.customFields.map(function (f) {
+            return { k: String(f.k || ''), v: String(f.v || '') };
+          }) : []
+        };
+
+        // Sanitize history with unique IDs
+        const seenHistIds = new Set();
+        const srcHist = Array.isArray(src.history) ? src.history : [];
+        fresh.history = srcHist.map(function (h) {
+          let hid = String(h.id || '').trim();
+          if (!hid || seenHistIds.has(hid)) hid = uid('srv');
+          seenHistIds.add(hid);
+          const rawKm = h.mileage !== undefined ? h.mileage : h.km;
+          return {
+            id: hid,
+            itemId: String(h.itemId || h.taskId || ''),
+            itemName: String(h.itemName || h.itemNameSnapshot || h.title || 'Замена'),
+            date: normalizeDateToISO(h.date || '') || getTodayLocalISO(),
+            mileage: parseCleanInt(rawKm),
+            brand: String(h.brand || h.partName || ''),
+            article: String(h.article || h.partArticle || h.partNumber || ''),
+            cost: parseCleanInt(h.cost !== undefined ? h.cost : h.price) || 0,
+            note: String(h.note || h.notes || ''),
+            createdAt: Number.isFinite(Number(h.createdAt)) ? Number(h.createdAt) : Date.now()
+          };
+        });
+
+        // Sanitize items with STRICT unique IDs (deduplicating any collisions)
+        const seenItemIds = new Set();
+        const srcItems = Array.isArray(src.items) ? src.items : (Array.isArray(src.tasks) ? src.tasks : null);
+        if (srcItems && srcItems.length) {
+          fresh.items = srcItems.map(function (it) {
+            let iid = String(it.id || '').trim();
+            if (!iid || seenItemIds.has(iid)) iid = uid('itm');
+            seenItemIds.add(iid);
+
+            let lastDate = normalizeDateToISO(it.lastDate || '');
+            let lastKm = parseCleanInt(it.lastKm !== undefined ? it.lastKm : it.lastMileage);
+
+            // If item has no lastDate/lastKm yet, seed once from its latest history record
+            if (!lastDate && lastKm === null) {
+              const related = fresh.history.filter(function (h) { return h.itemId === iid; });
+              if (related.length) {
+                related.sort(function (a, b) {
+                  if (b.date !== a.date) return b.date.localeCompare(a.date);
+                  return b.createdAt - a.createdAt;
+                });
+                lastDate = related[0].date;
+                lastKm = related[0].mileage;
+              }
+            }
+
+            return {
+              id: iid,
+              name: String(it.name || it.title || 'Пункт ТО'),
+              intervalKm: parseCleanInt(it.intervalKm !== undefined ? it.intervalKm : it.kmInterval) || 0,
+              intervalMonths: parseCleanInt(it.intervalMonths !== undefined ? it.intervalMonths : it.monthsInterval) || 0,
+              lastDate: lastDate,
+              lastKm: lastKm,
+              notes: String(it.notes || '')
+            };
+          });
+        }
+
+        // Sanitize catalog with unique IDs
+        const seenCatIds = new Set();
+        const srcCat = Array.isArray(src.catalog) ? src.catalog : (Array.isArray(src.reference) ? src.reference : null);
+        if (srcCat && srcCat.length) {
+          fresh.catalog = srcCat.map(function (c) {
+            let cid = String(c.id || '').trim();
+            if (!cid || seenCatIds.has(cid)) cid = uid('cat');
+            seenCatIds.add(cid);
+            let cat = String(c.category || 'Ходовая и прочее');
+            if (cat === 'Щётки' || cat === 'Лампы') cat = 'Щётки и свет';
+            if (cat === 'Ходовая' || cat === 'Другое') cat = 'Ходовая и прочее';
+            return {
+              id: cid,
+              category: CATALOG_CATEGORIES.indexOf(cat) !== -1 ? cat : 'Ходовая и прочее',
+              name: String(c.name || 'Расходник'),
+              brand: String(c.brand || ''),
+              article: String(c.article || ''),
+              specs: Array.isArray(c.specs) ? c.specs.map(function (s) {
+                return { k: String(s.k || ''), v: String(s.v || '') };
+              }) : [],
+              notes: String(c.notes || '')
+            };
+          });
+        }
+
+        if (src.lastBackupAt) fresh.lastBackupAt = String(src.lastBackupAt);
+        return fresh;
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+          return true;
+        } catch (e) {
+          if (e && (e.name === 'QuotaExceededError' || e.code === 22)) {
+            showToast('Недостаточно памяти браузера (лимит ~5 МБ)');
+          } else {
+            showToast('Ошибка сохранения данных');
+          }
+          return false;
+        }
+      }
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            state = sanitizeState(JSON.parse(raw));
+            return false;
+          }
+        } catch (e) {}
+
+        for (let i = 0; i < LEGACY_KEYS.length; i++) {
+          try {
+            const rawOld = localStorage.getItem(LEGACY_KEYS[i]);
+            if (rawOld && rawOld.charAt(0) === '{') {
+              state = sanitizeState(JSON.parse(rawOld));
+              saveState();
+              return true;
+            }
+          } catch (e) {}
+        }
+
+        state = createFreshState();
+        saveState();
+        return false;
       }
 
       // =========================================================
-      // 3. COLOR ENGINE & DYNAMIC 3/4 3D COROLLA AXIO SVG
+      // 5. COLOR ENGINE & 3/4 3D COROLLA AXIO SVG (NO HEADLIGHTS)
       // =========================================================
       function shadeHex(hex, pct) {
         let h = String(hex || '#c4cbd4').replace('#', '');
@@ -2344,26 +2580,26 @@
       }
 
       function hexToRgb(hex) {
-        let h = String(hex || '#f97316').replace('#', '');
+        let h = String(hex || '#e87a38').replace('#', '');
         if (h.length === 3) h = h[0] + h[0] + h[1] + h[1] + h[2] + h[2];
         const num = parseInt(h, 16);
-        if (isNaN(num)) return { r: 249, g: 115, b: 22 };
+        if (isNaN(num)) return { r: 232, g: 122, b: 56 };
         return { r: (num >> 16) & 255, g: (num >> 8) & 255, b: num & 255 };
       }
 
       function applyAccentTheme(hex) {
-        const clean = /^#[0-9a-fA-F]{6}$/.test(hex || '') ? hex : '#f97316';
+        const clean = /^#[0-9a-fA-F]{6}$/.test(hex || '') ? hex : '#e87a38';
         const rgb = hexToRgb(clean);
         const darker = shadeHex(clean, -12);
         const lighter = shadeHex(clean, 16);
         const lum = (0.299 * rgb.r + 0.587 * rgb.g + 0.114 * rgb.b) / 255;
-        const ink = lum > 0.45 ? '#120903' : '#ffffff';
+        const ink = lum > 0.45 ? '#140a03' : '#ffffff';
 
         const root = document.documentElement.style;
         root.setProperty('--accent', clean);
         root.setProperty('--accent-2', darker);
         root.setProperty('--accent-text', lighter);
-        root.setProperty('--accent-soft', 'rgba(' + rgb.r + ',' + rgb.g + ',' + rgb.b + ',0.14)');
+        root.setProperty('--accent-soft', 'rgba(' + rgb.r + ',' + rgb.g + ',' + rgb.b + ',0.15)');
         root.setProperty('--accent-border', 'rgba(' + rgb.r + ',' + rgb.g + ',' + rgb.b + ',0.40)');
         root.setProperty('--accent-glow', 'rgba(' + rgb.r + ',' + rgb.g + ',' + rgb.b + ',0.28)');
         root.setProperty('--accent-ink', ink);
@@ -2379,7 +2615,7 @@
         const midLo = shadeHex(base, -18);
         const deep = shadeHex(base, -42);
         const rim = shadeHex(base, 46);
-        const caliper = state.accentColor || '#f97316';
+        const caliper = state.accentColor || '#e87a38';
 
         function wheel(cx, cy, rx, ry) {
           return (
@@ -2492,8 +2728,8 @@
             '<rect x="219" y="75" width="12" height="3.2" rx="1.6" fill="' + deep + '" stroke="' + rim + '" stroke-opacity="0.5" stroke-width="0.6"/>' +
             '<rect x="272" y="70" width="11" height="3" rx="1.5" fill="' + deep + '" stroke="' + rim + '" stroke-opacity="0.5" stroke-width="0.6"/>' +
             '<path d="M188 61 C182 57 183 51 191 50 C197 50 202 54 201 60 Z" fill="url(#' + prefix + '_hood)" stroke="' + rim + '" stroke-opacity="0.45" stroke-width="0.8"/>' +
-            '<path d="M131 134 C131 108 145 96 161 98 C176 100 185 113 185 135" stroke="#0b0d11" stroke-width="3.5" fill="none"/>' +
-            '<path d="M266 124 C267 103 278 93 292 94 C306 95 316 106 316 123" stroke="#0b0d11" stroke-width="3" fill="none"/>' +
+            '<path d="M131 134 C131 108 145 96 161 98 C176 100 185 113 185 135" stroke="#0a0c10" stroke-width="3.5" fill="none"/>' +
+            '<path d="M266 124 C267 103 278 93 292 94 C306 95 316 106 316 123" stroke="#0a0c10" stroke-width="3" fill="none"/>' +
             wheel(158, 128, 22, 26) +
             wheel(291, 118, 18.5, 22) +
           '</svg>'
@@ -2508,10 +2744,10 @@
           const ctx = canvas.getContext('2d');
           if (!ctx) return;
 
-          const ac = accentHex || '#f97316';
+          const ac = accentHex || '#e87a38';
           const bg = ctx.createLinearGradient(0, 0, 180, 180);
           bg.addColorStop(0, '#181c24');
-          bg.addColorStop(1, '#0b0d11');
+          bg.addColorStop(1, '#0a0c10');
           ctx.fillStyle = bg;
           ctx.fillRect(0, 0, 180, 180);
 
@@ -2531,7 +2767,7 @@
           ctx.fill();
 
           [58, 126].forEach(function (cx) {
-            ctx.fillStyle = '#0b0d11';
+            ctx.fillStyle = '#0a0c10';
             ctx.beginPath();
             ctx.arc(cx, 92, 13, 0, Math.PI * 2);
             ctx.fill();
@@ -2548,7 +2784,7 @@
 
           ctx.fillStyle = ac;
           ctx.font = '700 13px -apple-system, BlinkMacSystemFont, sans-serif';
-          ctx.fillText('v3.2 VERIFIED', 90, 155);
+          ctx.fillText('v3.3 FIX', 90, 155);
 
           const url = canvas.toDataURL('image/png');
           const iconEl = document.getElementById('apple-touch-icon');
@@ -2559,195 +2795,42 @@
       }
 
       // =========================================================
-      // 4. SAFE STORAGE & AUTO-MIGRATION
+      // 6. MAINTENANCE STATUS ENGINE (STRICTLY USES item.lastDate / item.lastKm)
       // =========================================================
-      function normalizeState(raw) {
-        const fresh = createFreshState();
-        if (!raw || typeof raw !== 'object') return fresh;
-
-        const src = raw.data && typeof raw.data === 'object' ? raw.data : raw;
-
-        const odo = safeNum(src.odometer !== undefined ? src.odometer : src.mileage, fresh.odometer);
-        fresh.odometer = Math.max(0, Math.round(odo));
-
-        if (typeof src.carColor === 'string' && /^#[0-9a-fA-F]{6}$/.test(src.carColor)) {
-          fresh.carColor = src.carColor;
-        } else if (src.vehicle && typeof src.vehicle.colorHex === 'string') {
-          fresh.carColor = src.vehicle.colorHex;
-        }
-        if (typeof src.carColorName === 'string' && src.carColorName) {
-          fresh.carColorName = src.carColorName;
-        } else if (src.vehicle && src.vehicle.colorName) {
-          fresh.carColorName = src.vehicle.colorName;
-        }
-
-        const ac = src.accentColor || src.accentHex;
-        if (typeof ac === 'string' && /^#[0-9a-fA-F]{6}$/.test(ac)) {
-          fresh.accentColor = ac;
-        }
-
-        if (typeof src.carPhoto === 'string' && src.carPhoto.indexOf('data:image/') === 0) {
-          fresh.carPhoto = src.carPhoto;
-        }
-        fresh.carPhotoFit = src.carPhotoFit === 'contain' ? 'contain' : 'cover';
-
-        const srcPass = src.passport || src.vehicle || {};
-        fresh.passport = {
-          frame: srcPass.frame !== undefined ? String(srcPass.frame) : fresh.passport.frame,
-          vin: srcPass.vin !== undefined ? String(srcPass.vin) : '',
-          plate: srcPass.plate !== undefined ? String(srcPass.plate) : '',
-          engine: srcPass.engine !== undefined ? String(srcPass.engine) : fresh.passport.engine,
-          trans: srcPass.trans !== undefined ? String(srcPass.trans) : fresh.passport.trans,
-          tireSize: srcPass.tireSize !== undefined ? String(srcPass.tireSize) : fresh.passport.tireSize,
-          tirePressure: srcPass.tirePressure !== undefined ? String(srcPass.tirePressure) : fresh.passport.tirePressure,
-          battery: srcPass.battery !== undefined ? String(srcPass.battery) : fresh.passport.battery,
-          osago: srcPass.osago || srcPass.osagoExp || '',
-          tank: srcPass.tank || srcPass.fuel || fresh.passport.tank,
-          customFields: Array.isArray(srcPass.customFields) ? srcPass.customFields.map(function (f) {
-            return { k: String(f.k || ''), v: String(f.v || '') };
-          }) : []
-        };
-
-        const srcHist = Array.isArray(src.history) ? src.history : [];
-        fresh.history = srcHist.map(function (h) {
-          return {
-            id: String(h.id || uid('srv')),
-            itemId: String(h.itemId || h.taskId || ''),
-            itemName: String(h.itemName || h.itemNameSnapshot || h.title || 'Замена'),
-            date: String(h.date || todayISO()),
-            mileage: Math.max(0, Math.round(safeNum(h.mileage !== undefined ? h.mileage : h.km, 0))),
-            brand: String(h.brand || h.partName || ''),
-            article: String(h.article || h.partArticle || h.partNumber || ''),
-            cost: Math.max(0, Math.round(safeNum(h.cost !== undefined ? h.cost : h.price, 0))),
-            note: String(h.note || h.notes || ''),
-            createdAt: safeNum(h.createdAt, Date.now())
-          };
+      function getLatestHistoryRecordForItem(itemId) {
+        const recs = state.history.filter(function (h) { return h.itemId === itemId; });
+        if (!recs.length) return null;
+        recs.sort(function (a, b) {
+          if (b.date !== a.date) return b.date.localeCompare(a.date);
+          return b.createdAt - a.createdAt;
         });
-
-        const srcItems = Array.isArray(src.items) ? src.items : (Array.isArray(src.tasks) ? src.tasks : null);
-        if (srcItems && srcItems.length) {
-          fresh.items = srcItems.map(function (it) {
-            const id = String(it.id || uid('itm'));
-            const rawLastKm = it.lastKm !== undefined ? it.lastKm : it.lastMileage;
-            const hasLastKm = rawLastKm !== null && rawLastKm !== undefined && rawLastKm !== '';
-            return {
-              id: id,
-              name: String(it.name || it.title || 'Пункт ТО'),
-              intervalKm: Math.max(0, Math.round(safeNum(it.intervalKm !== undefined ? it.intervalKm : it.kmInterval, 0))),
-              intervalMonths: Math.max(0, Math.round(safeNum(it.intervalMonths !== undefined ? it.intervalMonths : it.monthsInterval, 0))),
-              lastDate: String(it.lastDate || ''),
-              lastKm: hasLastKm ? Math.max(0, Math.round(safeNum(rawLastKm, 0))) : null
-            };
-          });
-        }
-
-        const srcCat = Array.isArray(src.catalog) ? src.catalog : (Array.isArray(src.reference) ? src.reference : null);
-        if (srcCat && srcCat.length) {
-          fresh.catalog = srcCat.map(function (c) {
-            let cat = String(c.category || 'Ходовая и прочее');
-            if (cat === 'Щётки' || cat === 'Лампы') cat = 'Щётки и свет';
-            if (cat === 'Ходовая' || cat === 'Другое') cat = 'Ходовая и прочее';
-            return {
-              id: String(c.id || uid('cat')),
-              category: CATALOG_CATEGORIES.indexOf(cat) !== -1 ? cat : 'Ходовая и прочее',
-              name: String(c.name || 'Расходник'),
-              brand: String(c.brand || ''),
-              article: String(c.article || ''),
-              specs: Array.isArray(c.specs) ? c.specs.map(function (s) {
-                return { k: String(s.k || ''), v: String(s.v || '') };
-              }) : [],
-              notes: String(c.notes || '')
-            };
-          });
-        }
-
-        if (src.lastBackupAt) fresh.lastBackupAt = String(src.lastBackupAt);
-        return fresh;
-      }
-
-      function saveState() {
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-          return true;
-        } catch (e) {
-          if (e && (e.name === 'QuotaExceededError' || e.code === 22)) {
-            showToast('Недостаточно памяти браузера (лимит ~5 МБ)');
-          } else {
-            showToast('Ошибка сохранения данных');
-          }
-          return false;
-        }
-      }
-
-      function loadState() {
-        try {
-          const raw = localStorage.getItem(STORAGE_KEY);
-          if (raw) {
-            state = normalizeState(JSON.parse(raw));
-            return false;
-          }
-        } catch (e) {}
-
-        // Auto-migrate from previous versions
-        for (let i = 0; i < LEGACY_KEYS.length; i++) {
-          try {
-            const rawOld = localStorage.getItem(LEGACY_KEYS[i]);
-            if (rawOld && rawOld.charAt(0) === '{') {
-              const parsed = JSON.parse(rawOld);
-              state = normalizeState(parsed);
-              saveState();
-              return true;
-            }
-          } catch (e) {}
-        }
-
-        state = createFreshState();
-        saveState();
-        return false;
-      }
-
-      // =========================================================
-      // 5. MAINTENANCE STATUS ENGINE
-      // =========================================================
-      function getItemLastService(item) {
-        const recs = state.history.filter(function (h) { return h.itemId === item.id; });
-        if (recs.length) {
-          recs.sort(function (a, b) {
-            if (b.mileage !== a.mileage) return b.mileage - a.mileage;
-            if (b.date !== a.date) return b.date.localeCompare(a.date);
-            return b.createdAt - a.createdAt;
-          });
-          return { date: recs[0].date, mileage: recs[0].mileage, brand: recs[0].brand, article: recs[0].article };
-        }
-        if (item.lastDate || (item.lastKm !== null && item.lastKm !== undefined)) {
-          return { date: item.lastDate || '', mileage: safeNum(item.lastKm, 0), brand: '', article: '' };
-        }
-        return null;
+        return recs[0];
       }
 
       function calcStatus(item) {
-        const last = getItemLastService(item);
-        if (!last) {
-          return { status: 'unset', label: 'Нет данных', last: null, pct: 0, remKm: null, remDays: null, rank: 3 };
+        const hasDate = Boolean(item.lastDate && parseISODateLocal(item.lastDate));
+        const hasKm = item.lastKm !== null && item.lastKm !== undefined;
+        if (!hasDate && !hasKm) {
+          return { status: 'unset', label: 'Нет данных', pct: 0, remKm: null, remDays: null, rank: 3 };
         }
 
-        const intKm = Math.max(0, safeNum(item.intervalKm, 0));
-        const intMo = Math.max(0, safeNum(item.intervalMonths, 0));
+        const intKm = item.intervalKm || 0;
+        const intMo = item.intervalMonths || 0;
 
         let kmPct = 0, remKm = null, kmOver = false, kmSoon = false;
-        if (intKm > 0) {
-          const usedKm = Math.max(0, state.odometer - safeNum(last.mileage, 0));
-          remKm = intKm - (state.odometer - safeNum(last.mileage, 0));
-          kmPct = Math.max(0, Math.min(100, (usedKm / intKm) * 100));
+        if (intKm > 0 && hasKm) {
+          const usedKm = state.odometer - item.lastKm;
+          remKm = intKm - usedKm;
+          kmPct = Math.max(0, Math.min(100, (Math.max(0, usedKm) / intKm) * 100));
           if (remKm <= 0) { kmOver = true; kmPct = 100; }
           else if (kmPct >= 85 || remKm <= 1000) { kmSoon = true; }
         }
 
         let moPct = 0, remDays = null, moOver = false, moSoon = false;
-        if (intMo > 0 && last.date) {
-          const due = addMonthsSafe(last.date, intMo);
+        if (intMo > 0 && hasDate) {
+          const due = addMonthsLocal(item.lastDate, intMo);
           if (due) {
-            remDays = daysUntilDate(due);
+            remDays = daysUntilDateLocal(due);
             if (remDays !== null) {
               const totalDays = Math.max(1, intMo * 30.4375);
               moPct = Math.max(0, Math.min(100, ((totalDays - remDays) / totalDays) * 100));
@@ -2758,13 +2841,13 @@
         }
 
         const pct = Math.max(kmPct, moPct);
-        if (kmOver || moOver) return { status: 'overdue', label: 'Просрочено', last: last, pct: 100, remKm: remKm, remDays: remDays, rank: 0 };
-        if (kmSoon || moSoon) return { status: 'soon', label: 'Скоро', last: last, pct: pct, remKm: remKm, remDays: remDays, rank: 1 };
-        return { status: 'ok', label: 'Норма', last: last, pct: pct, remKm: remKm, remDays: remDays, rank: 2 };
+        if (kmOver || moOver) return { status: 'overdue', label: 'Просрочено', pct: 100, remKm: remKm, remDays: remDays, rank: 0 };
+        if (kmSoon || moSoon) return { status: 'soon', label: 'Скоро', pct: pct, remKm: remKm, remDays: remDays, rank: 1 };
+        return { status: 'ok', label: 'Норма', pct: pct, remKm: remKm, remDays: remDays, rank: 2 };
       }
 
       // =========================================================
-      // 6. RENDERING
+      // 7. RENDERING
       // =========================================================
       function renderAll() {
         renderHeroAndPassport();
@@ -2827,11 +2910,11 @@
           chips.push('<span class="spec-chip"><span class="spec-chip-k">АКБ:</span><span class="spec-chip-v">' + esc(p.battery) + '</span></span>');
         }
         if (p.osago) {
-          const dt = parseISODate(p.osago);
-          const dLeft = daysUntilDate(dt);
+          const dt = parseISODateLocal(p.osago);
+          const dLeft = daysUntilDateLocal(dt);
           if (dLeft !== null) {
             let cls = '';
-            let txt = 'ОСАГО до ' + fmtDateRU(p.osago);
+            let txt = 'ОСАГО до ' + formatDateRu(p.osago);
             if (dLeft <= 0) { cls = 'warn-overdue'; txt = 'ОСАГО просрочен!'; }
             else if (dLeft <= 30) { cls = 'warn-soon'; txt = 'ОСАГО: ' + dLeft + ' дн.'; }
             chips.push('<span class="spec-chip ' + cls + '"><span class="spec-chip-v">' + esc(txt) + '</span></span>');
@@ -2878,7 +2961,7 @@
             { k: 'Размер шин', v: p.tireSize },
             { k: 'Давление шин', v: p.tirePressure },
             { k: 'Тип АКБ', v: p.battery },
-            { k: 'ОСАГО до', v: p.osago ? fmtDateRU(p.osago) : '' }
+            { k: 'ОСАГО до', v: p.osago ? formatDateRu(p.osago) : '' }
           ];
           (p.customFields || []).forEach(function (cf) {
             if (cf.k || cf.v) cells.push({ k: cf.k || 'Поле', v: cf.v, copy: true });
@@ -2957,13 +3040,20 @@
               '</div>';
           }
 
-          const partInfo = [st.last && st.last.brand, st.last && st.last.article].filter(Boolean).join(' · ');
-          const metaRow = st.last ? (
-            '<div class="card-meta-row">' +
-              '<div>Замена: <span class="tabular" style="color:var(--text-sec);">' + esc(fmtDateRU(st.last.date)) + '</span> (' + fmtNum(st.last.mileage) + ' км)</div>' +
-              (partInfo ? '<span class="part-pill">' + esc(partInfo) + '</span>' : '') +
-            '</div>'
-          ) : '';
+          const lastHist = getLatestHistoryRecordForItem(item.id);
+          const partInfo = lastHist ? [lastHist.brand, lastHist.article].filter(Boolean).join(' · ') : '';
+
+          let metaRow = '';
+          if (item.lastDate || item.lastKm !== null) {
+            const dateStr = item.lastDate ? formatDateRu(item.lastDate) : '';
+            const kmStr = item.lastKm !== null ? fmtNum(item.lastKm) + ' км' : '';
+            const combined = [dateStr, kmStr ? '(' + kmStr + ')' : ''].filter(Boolean).join(' ');
+            metaRow =
+              '<div class="card-meta-row">' +
+                '<div>Замена: <span class="tabular" style="color:var(--text-sec);">' + esc(combined) + '</span></div>' +
+                (partInfo ? '<span class="part-pill">' + esc(partInfo) + '</span>' : '') +
+              '</div>';
+          }
 
           return (
             '<article class="card">' +
@@ -3004,11 +3094,10 @@
 
         records.sort(function (a, b) {
           if (b.date !== a.date) return b.date.localeCompare(a.date);
-          if (b.mileage !== a.mileage) return b.mileage - a.mileage;
           return b.createdAt - a.createdAt;
         });
 
-        const totalCost = records.reduce(function (sum, r) { return sum + safeNum(r.cost, 0); }, 0);
+        const totalCost = records.reduce(function (sum, r) { return sum + (r.cost || 0); }, 0);
         document.getElementById('stat-hist-count').textContent = fmtNum(records.length);
         document.getElementById('stat-hist-cost').textContent = fmtNum(totalCost) + ' ₽';
 
@@ -3021,11 +3110,12 @@
         container.innerHTML = records.map(function (r) {
           const itm = state.items.find(function (i) { return i.id === r.itemId; });
           const title = itm ? itm.name : (r.itemName || 'Запись ТО');
+          const kmPart = r.mileage !== null ? ' · ' + fmtNum(r.mileage) + ' км' : '';
           return (
             '<article class="card">' +
               '<div class="card-header">' +
                 '<div>' +
-                  '<div class="card-sub tabular" style="color:var(--text-sec); font-weight:600;">' + esc(fmtDateRU(r.date)) + ' · ' + fmtNum(r.mileage) + ' км</div>' +
+                  '<div class="card-sub tabular" style="color:var(--text-sec); font-weight:600;">' + esc(formatDateRu(r.date)) + esc(kmPart) + '</div>' +
                   '<div class="card-title" style="margin-top:2px;">' + esc(title) + '</div>' +
                 '</div>' +
                 (r.cost ? '<div class="tabular" style="font-size:15px; font-weight:800; color:var(--accent-text); flex-shrink:0;">' + fmtNum(r.cost) + ' ₽</div>' : '') +
@@ -3037,9 +3127,9 @@
                 '</div>'
               ) : '') +
               (r.note ? '<div class="ref-note">' + esc(r.note) + '</div>' : '') +
-              '<div style="margin-top:10px; padding-top:8px; border-top:1px solid rgba(255,255,255,0.06); display:flex; justify-content:flex-end; gap:12px;">' +
-                '<button type="button" data-action="edit-history" data-id="' + esc(r.id) + '" style="color:var(--text-sec); font-size:13px; font-weight:600; padding:4px 8px;">Изменить</button>' +
-                '<button type="button" data-action="delete-history" data-id="' + esc(r.id) + '" style="color:var(--overdue); font-size:13px; font-weight:600; padding:4px 8px;">Удалить</button>' +
+              '<div style="margin-top:10px; padding-top:8px; border-top:1px solid rgba(255,255,255,0.06); display:flex; justify-content:flex-end; gap:10px;">' +
+                '<button type="button" class="btn-mini-glass" data-action="edit-history" data-id="' + esc(r.id) + '">✎ Изменить</button>' +
+                '<button type="button" class="btn-mini-glass" data-action="delete-history" data-id="' + esc(r.id) + '" style="color:var(--overdue); border-color:rgba(239,68,68,0.28);">🗑 Удалить</button>' +
               '</div>' +
             '</article>'
           );
@@ -3116,7 +3206,7 @@
         document.getElementById('stat-data-to').textContent = state.items.length + ' / ' + state.history.length;
         document.getElementById('stat-data-cat').textContent = fmtNum(state.catalog.length);
         document.getElementById('stat-last-backup').textContent = state.lastBackupAt
-          ? 'Последний бэкап: ' + fmtDateRU(state.lastBackupAt.slice(0, 10))
+          ? 'Последний бэкап: ' + formatDateRu(state.lastBackupAt.slice(0, 10))
           : 'Последний бэкап: ещё не делался';
 
         try {
@@ -3142,7 +3232,7 @@
       }
 
       // =========================================================
-      // 7. MODALS & FORM BUILDERS
+      // 8. MODALS & FORM BUILDERS
       // =========================================================
       function openModal(id) {
         const el = document.getElementById(id);
@@ -3191,7 +3281,7 @@
 
       function openOdoModal() {
         const inp = document.getElementById('input-odo');
-        inp.value = state.odometer;
+        inp.value = fmtNum(state.odometer);
         document.getElementById('odo-warn').textContent = '';
         openModal('modal-odo');
         setTimeout(function () { inp.focus(); }, 60);
@@ -3216,7 +3306,7 @@
       }
 
       function openAccentModal() {
-        const cur = (state.accentColor || '#f97316').toLowerCase();
+        const cur = (state.accentColor || '#e87a38').toLowerCase();
         document.getElementById('accent-presets-grid').innerHTML = ACCENT_THEMES.map(function (a) {
           const active = a.hex.toLowerCase() === cur ? ' active' : '';
           return (
@@ -3273,11 +3363,11 @@
             canvas.width = w;
             canvas.height = h;
             const ctx = canvas.getContext('2d');
-            ctx.fillStyle = '#0b0d11';
+            ctx.fillStyle = '#0a0c10';
             ctx.fillRect(0, 0, w, h);
             ctx.drawImage(img, 0, 0, w, h);
             const prevPhoto = state.carPhoto;
-            state.carPhoto = canvas.toDataURL('image/jpeg', 0.78);
+            state.carPhoto = canvas.toDataURL('image/jpeg', 0.8);
             if (saveState()) {
               renderHeroAndPassport();
               renderDataTab();
@@ -3314,6 +3404,7 @@
         openModal('modal-passport');
       }
 
+      // SCENARIO 1: Log NEW replacement OR edit history record
       function openServiceModal(itemId, historyId, manual) {
         const item = itemId ? state.items.find(function (i) { return i.id === itemId; }) : null;
         const rec = historyId ? state.history.find(function (h) { return h.id === historyId; }) : null;
@@ -3330,26 +3421,61 @@
         manualInp.required = showManual;
         manualInp.value = rec ? (rec.itemName || '') : '';
 
-        document.getElementById('srv-date').value = rec ? rec.date : todayISO();
-        document.getElementById('srv-mileage').value = rec ? rec.mileage : state.odometer;
+        // Info banner with previous saved record (for new replacement on an item)
+        const banner = document.getElementById('srv-prev-banner');
+        const prevBtn = document.getElementById('btn-srv-prev-date');
+        if (item && !rec) {
+          banner.classList.remove('hidden');
+          if (item.lastDate || item.lastKm !== null) {
+            const pParts = [];
+            if (item.lastDate) pParts.push(formatDateRu(item.lastDate));
+            if (item.lastKm !== null) pParts.push(fmtNum(item.lastKm) + ' км');
+            document.getElementById('srv-prev-text').innerHTML = 'Предыдущая запись: <strong class="tabular">' + esc(pParts.join(' · ')) + '</strong>';
+          } else {
+            document.getElementById('srv-prev-text').textContent = 'Замен ещё не было';
+          }
+          if (item.lastDate) {
+            prevBtn.classList.remove('hidden');
+            prevBtn.dataset.prevDate = item.lastDate;
+          } else {
+            prevBtn.classList.add('hidden');
+          }
+        } else {
+          banner.classList.add('hidden');
+          prevBtn.classList.add('hidden');
+        }
+
+        // Default values
+        document.getElementById('srv-date').value = rec ? rec.date : getTodayLocalISO();
+        if (rec) {
+          document.getElementById('srv-mileage').value = rec.mileage !== null ? fmtNum(rec.mileage) : '';
+        } else {
+          document.getElementById('srv-mileage').value = fmtNum(state.odometer);
+        }
+
+        document.getElementById('srv-update-odo-wrap').classList.toggle('hidden', Boolean(rec));
+        document.getElementById('srv-update-odo').checked = true;
+
         document.getElementById('srv-brand').value = rec ? (rec.brand || '') : '';
         document.getElementById('srv-article').value = rec ? (rec.article || '') : '';
-        document.getElementById('srv-cost').value = (rec && rec.cost) ? rec.cost : '';
+        document.getElementById('srv-cost').value = (rec && rec.cost) ? fmtNum(rec.cost) : '';
         document.getElementById('srv-note').value = rec ? (rec.note || '') : '';
 
         openModal('modal-service');
       }
 
+      // SCENARIO 2: Edit item (Pencil) — pre-fills EXACT item.lastDate & item.lastKm
       function openItemModal(itemId) {
         const item = itemId ? state.items.find(function (i) { return i.id === itemId; }) : null;
-        const last = item ? getItemLastService(item) : null;
         document.getElementById('itm-id').value = item ? item.id : '';
         document.getElementById('itm-modal-title').textContent = item ? 'Редактировать пункт ТО' : 'Добавить пункт ТО';
         document.getElementById('itm-name').value = item ? item.name : '';
-        document.getElementById('itm-km').value = (item && item.intervalKm) ? item.intervalKm : '';
-        document.getElementById('itm-months').value = (item && item.intervalMonths) ? item.intervalMonths : '';
-        document.getElementById('itm-last-date').value = last ? (last.date || '') : '';
-        document.getElementById('itm-last-km').value = (last && last.mileage !== null) ? last.mileage : '';
+        document.getElementById('itm-km').value = (item && item.intervalKm) ? fmtNum(item.intervalKm) : '';
+        document.getElementById('itm-months').value = (item && item.intervalMonths) ? String(item.intervalMonths) : '';
+        // Strictly pre-fill THIS item's saved lastDate & lastKm (NEVER today or state.odometer)
+        document.getElementById('itm-last-date').value = item ? (item.lastDate || '') : '';
+        document.getElementById('itm-last-km').value = (item && item.lastKm !== null) ? fmtNum(item.lastKm) : '';
+        document.getElementById('itm-notes').value = item ? (item.notes || '') : '';
         document.getElementById('btn-delete-item').classList.toggle('hidden', !item);
         openModal('modal-item');
       }
@@ -3379,30 +3505,30 @@
       }
 
       // =========================================================
-      // 8. BACKUP EXPORT / IMPORT
+      // 9. BACKUP EXPORT / IMPORT (WITH sanitizeState)
       // =========================================================
       function buildBackupJSON() {
         return JSON.stringify({
           app: 'axio_to',
-          version: '3.2',
+          version: '3.3',
           exportedAt: new Date().toISOString(),
           data: state
         }, null, 2);
       }
 
       async function exportBackup() {
-        state.lastBackupAt = new Date().toISOString();
+        state.lastBackupAt = getTodayLocalISO();
         saveState();
         renderDataTab();
 
         const jsonStr = buildBackupJSON();
-        const fileName = 'axio-to-backup-' + todayISO() + '.json';
+        const fileName = 'axio-to-backup-' + getTodayLocalISO() + '.json';
 
         try {
           if (typeof File !== 'undefined' && navigator.canShare) {
             const file = new File([jsonStr], fileName, { type: 'application/json' });
             if (navigator.canShare({ files: [file] })) {
-              await navigator.share({ files: [file], title: 'Бэкап Axio ТО v3.2' });
+              await navigator.share({ files: [file], title: 'Бэкап Axio ТО v3.3' });
               showToast('Бэкап сохранён');
               return;
             }
@@ -3435,17 +3561,17 @@
             showToast('Неверный формат файла бэкапа');
             return;
           }
-          const normalized = normalizeState(candidate);
+          const sanitized = sanitizeState(candidate);
           openConfirm(
             'Восстановить данные?',
-            'Пробег: ' + fmtNum(normalized.odometer) + ' км, узлов ТО: ' + normalized.items.length + ', истории: ' + normalized.history.length + '. Текущие данные будут заменены.',
+            'Пробег: ' + fmtNum(sanitized.odometer) + ' км, узлов ТО: ' + sanitized.items.length + ', истории: ' + sanitized.history.length + '. Текущие данные будут заменены.',
             function () {
-              state = normalized;
+              state = sanitized;
               saveState();
               applyAccentTheme(state.accentColor);
               generateIOSIcon(state.carColor, state.accentColor);
               renderAll();
-              showToast('Данные восстановлены!');
+              showToast('Данные восстановлены и проверены!');
             }
           );
         } catch (e) {
@@ -3454,12 +3580,10 @@
       }
 
       // =========================================================
-      // 9. SAFE EVENT DELEGATION & FORM HANDLERS
+      // 10. EVENT DELEGATION & FORM HANDLERS
       // =========================================================
       function bindEvents() {
-        // Global click delegation via data-action
         document.addEventListener('click', function (e) {
-          // Backdrop close
           if (e.target.classList && e.target.classList.contains('modal-backdrop')) {
             closeModal(e.target.id);
             return;
@@ -3489,7 +3613,9 @@
               break;
             case 'add-odo-km': {
               const inp = document.getElementById('input-odo');
-              inp.value = Math.max(0, safeNum(inp.value, state.odometer) + safeNum(id, 0));
+              const cur = parseCleanInt(inp.value);
+              const base = cur !== null ? cur : state.odometer;
+              inp.value = fmtNum(base + (parseCleanInt(id) || 0));
               document.getElementById('odo-warn').textContent = '';
               break;
             }
@@ -3516,10 +3642,10 @@
               openAccentModal();
               break;
             case 'reset-accent':
-              state.accentColor = '#f97316';
+              state.accentColor = '#e87a38';
               saveState();
-              applyAccentTheme('#f97316');
-              generateIOSIcon(state.carColor, '#f97316');
+              applyAccentTheme('#e87a38');
+              generateIOSIcon(state.carColor, '#e87a38');
               renderHeroAndPassport();
               openAccentModal();
               showToast('Сброшено на Медный оранжевый');
@@ -3587,6 +3713,14 @@
             case 'log-service':
               openServiceModal(id, null, false);
               break;
+            case 'srv-set-today':
+              document.getElementById('srv-date').value = getTodayLocalISO();
+              break;
+            case 'srv-set-prev-date': {
+              const prev = el.dataset.prevDate;
+              if (prev) document.getElementById('srv-date').value = prev;
+              break;
+            }
             case 'add-history-manual':
               openServiceModal(null, null, true);
               break;
@@ -3596,8 +3730,23 @@
               break;
             }
             case 'delete-history':
-              openConfirm('Удалить запись?', 'Запись исчезнет из истории, а счётчик пересчитается.', function () {
+              openConfirm('Удалить запись?', 'Запись исчезнет из истории, а счётчик узла пересчитается.', function () {
+                const deleted = state.history.find(function (h) { return h.id === id; });
                 state.history = state.history.filter(function (h) { return h.id !== id; });
+                // Sync linked item if needed
+                if (deleted && deleted.itemId) {
+                  const linked = state.items.find(function (i) { return i.id === deleted.itemId; });
+                  if (linked) {
+                    const latest = getLatestHistoryRecordForItem(linked.id);
+                    if (latest) {
+                      linked.lastDate = latest.date;
+                      linked.lastKm = latest.mileage;
+                    } else {
+                      linked.lastDate = '';
+                      linked.lastKm = null;
+                    }
+                  }
+                }
                 saveState();
                 renderAll();
                 showToast('Запись удалена');
@@ -3641,7 +3790,7 @@
               exportBackup();
               break;
             case 'copy-backup':
-              state.lastBackupAt = new Date().toISOString();
+              state.lastBackupAt = getTodayLocalISO();
               saveState();
               renderDataTab();
               copyText(buildBackupJSON(), 'JSON скопирован в буфер');
@@ -3678,7 +3827,7 @@
           }
         });
 
-        // Custom color inputs
+        // Inputs
         document.addEventListener('input', function (e) {
           if (e.target.id === 'input-car-custom-color') {
             state.carColor = e.target.value;
@@ -3697,9 +3846,9 @@
             document.querySelectorAll('#accent-presets-grid .accent-card').forEach(function (c) { c.classList.remove('active'); });
             renderHeroAndPassport();
           } else if (e.target.id === 'input-odo') {
-            const val = safeNum(e.target.value, 0);
+            const val = parseCleanInt(e.target.value);
             const warn = document.getElementById('odo-warn');
-            if (val < state.odometer) {
+            if (val !== null && val < state.odometer) {
               warn.textContent = 'Внимание: значение меньше текущего (' + fmtNum(state.odometer) + ' км). Можно сохранить для корректировки.';
             } else {
               warn.textContent = '';
@@ -3731,7 +3880,12 @@
         // Form Submissions
         document.getElementById('form-odo').addEventListener('submit', function (e) {
           e.preventDefault();
-          const val = Math.max(0, Math.round(safeNum(document.getElementById('input-odo').value, 0)));
+          blurActiveInput();
+          const val = parseCleanInt(document.getElementById('input-odo').value);
+          if (val === null) {
+            showToast('Введите корректный пробег');
+            return;
+          }
           state.odometer = val;
           saveState();
           closeModal('modal-odo');
@@ -3741,6 +3895,7 @@
 
         document.getElementById('form-passport').addEventListener('submit', function (e) {
           e.preventDefault();
+          blurActiveInput();
           state.passport = {
             frame: document.getElementById('p-frame').value.trim(),
             vin: document.getElementById('p-vin').value.trim(),
@@ -3751,7 +3906,7 @@
             tireSize: document.getElementById('p-tire-size').value.trim(),
             tirePressure: document.getElementById('p-tire-pressure').value.trim(),
             battery: document.getElementById('p-battery').value.trim(),
-            osago: document.getElementById('p-osago').value,
+            osago: normalizeDateToISO(document.getElementById('p-osago').value),
             customFields: readKvRows('p-custom-fields')
           };
           saveState();
@@ -3760,22 +3915,40 @@
           showToast('Паспорт авто сохранён');
         });
 
+        // SUBMIT: Log NEW replacement OR edit History record
         document.getElementById('form-service').addEventListener('submit', function (e) {
           e.preventDefault();
-          const itemId = document.getElementById('srv-item-id').value;
+          blurActiveInput();
+
+          const targetItemId = document.getElementById('srv-item-id').value;
           const histId = document.getElementById('srv-history-id').value;
-          const item = itemId ? state.items.find(function (i) { return i.id === itemId; }) : null;
-          const date = document.getElementById('srv-date').value || todayISO();
-          const mileage = Math.max(0, Math.round(safeNum(document.getElementById('srv-mileage').value, 0)));
+          const item = targetItemId ? state.items.find(function (i) { return i.id === targetItemId; }) : null;
+
+          // Read exact date from input (never substitute today if user picked a date)
+          const rawDate = document.getElementById('srv-date').value;
+          const date = normalizeDateToISO(rawDate);
+          if (!date) {
+            showToast('Укажите корректную дату');
+            return;
+          }
+
+          // Read exact mileage via parseCleanInt (never fallback to state.odometer!)
+          const mileage = parseCleanInt(document.getElementById('srv-mileage').value);
           const brand = document.getElementById('srv-brand').value.trim();
           const article = document.getElementById('srv-article').value.trim();
-          const cost = Math.max(0, Math.round(safeNum(document.getElementById('srv-cost').value, 0)));
+          const cost = parseCleanInt(document.getElementById('srv-cost').value) || 0;
           const note = document.getElementById('srv-note').value.trim();
           const manualTitle = document.getElementById('srv-manual-title').value.trim();
+          const shouldUpdateOdo = document.getElementById('srv-update-odo').checked;
+
+          let savedLabel = item ? item.name : (manualTitle || 'Запись ТО');
 
           if (histId) {
             const idx = state.history.findIndex(function (h) { return h.id === histId; });
             if (idx !== -1) {
+              const prevLatest = item ? getLatestHistoryRecordForItem(item.id) : null;
+              const isLatest = Boolean(prevLatest && prevLatest.id === histId);
+
               state.history[idx] = {
                 id: state.history[idx].id,
                 itemId: state.history[idx].itemId,
@@ -3788,12 +3961,19 @@
                 note: note,
                 createdAt: state.history[idx].createdAt
               };
+              savedLabel = state.history[idx].itemName;
+
+              // Sync strictly this linked item if this was its latest record
+              if (item && isLatest) {
+                item.lastDate = date;
+                item.lastKm = mileage;
+              }
             }
           } else {
             state.history.push({
               id: uid('srv'),
               itemId: item ? item.id : '',
-              itemName: item ? item.name : (manualTitle || 'Запись ТО'),
+              itemName: savedLabel,
               date: date,
               mileage: mileage,
               brand: brand,
@@ -3802,50 +3982,90 @@
               note: note,
               createdAt: Date.now()
             });
-          }
 
-          if (item && (item.lastKm === null || mileage >= item.lastKm)) {
-            item.lastDate = date;
-            item.lastKm = mileage;
-          }
-          if (mileage > state.odometer) {
-            state.odometer = mileage;
+            // Strictly update THIS item's lastDate & lastKm to exact entered values
+            if (item) {
+              item.lastDate = date;
+              item.lastKm = mileage;
+            }
+
+            // Update global odometer ONLY if checkbox is checked and entered km > current odometer
+            if (shouldUpdateOdo && mileage !== null && mileage > state.odometer) {
+              state.odometer = mileage;
+            }
           }
 
           saveState();
           closeModal('modal-service');
           renderAll();
-          showToast('Замена сохранена');
+
+          const toastParts = [savedLabel, formatDateRu(date)];
+          if (mileage !== null) toastParts.push(fmtNum(mileage) + ' км');
+          showToast('Сохранено: ' + toastParts.join(' · '));
         });
 
+        // SUBMIT: Edit / Add Item (Pencil) — strictly isolated to item.id === targetId
         document.getElementById('form-item').addEventListener('submit', function (e) {
           e.preventDefault();
-          const id = document.getElementById('itm-id').value;
+          blurActiveInput();
+
+          const targetId = document.getElementById('itm-id').value;
           const name = document.getElementById('itm-name').value.trim();
           if (!name) return;
-          const intervalKm = Math.max(0, Math.round(safeNum(document.getElementById('itm-km').value, 0)));
-          const intervalMonths = Math.max(0, Math.round(safeNum(document.getElementById('itm-months').value, 0)));
-          const lastDate = document.getElementById('itm-last-date').value;
-          const lastKmRaw = document.getElementById('itm-last-km').value;
-          const lastKm = lastKmRaw !== '' ? Math.max(0, Math.round(safeNum(lastKmRaw, 0))) : null;
 
-          if (id) {
-            const idx = state.items.findIndex(function (i) { return i.id === id; });
+          const intervalKm = parseCleanInt(document.getElementById('itm-km').value) || 0;
+          const intervalMonths = parseCleanInt(document.getElementById('itm-months').value) || 0;
+          const lastDate = normalizeDateToISO(document.getElementById('itm-last-date').value);
+          const lastKm = parseCleanInt(document.getElementById('itm-last-km').value);
+          const notes = document.getElementById('itm-notes').value.trim();
+
+          if (targetId) {
+            const idx = state.items.findIndex(function (i) { return i.id === targetId; });
             if (idx !== -1) {
-              state.items[idx] = { id: id, name: name, intervalKm: intervalKm, intervalMonths: intervalMonths, lastDate: lastDate, lastKm: lastKm };
+              state.items[idx] = {
+                id: targetId,
+                name: name,
+                intervalKm: intervalKm,
+                intervalMonths: intervalMonths,
+                lastDate: lastDate,
+                lastKm: lastKm,
+                notes: notes
+              };
+
+              // Gently sync latest history record for THIS item only (no duplicates)
+              const latestRec = getLatestHistoryRecordForItem(targetId);
+              if (latestRec) {
+                if (lastDate) latestRec.date = lastDate;
+                latestRec.mileage = lastKm;
+                latestRec.itemName = name;
+              }
             }
           } else {
-            state.items.push({ id: uid('itm'), name: name, intervalKm: intervalKm, intervalMonths: intervalMonths, lastDate: lastDate, lastKm: lastKm });
+            state.items.push({
+              id: uid('itm'),
+              name: name,
+              intervalKm: intervalKm,
+              intervalMonths: intervalMonths,
+              lastDate: lastDate,
+              lastKm: lastKm,
+              notes: notes
+            });
           }
 
           saveState();
           closeModal('modal-item');
           renderAll();
-          showToast('Пункт ТО сохранён');
+
+          const toastParts = [name];
+          if (lastDate) toastParts.push(formatDateRu(lastDate));
+          if (lastKm !== null) toastParts.push(fmtNum(lastKm) + ' км');
+          showToast('Сохранено: ' + toastParts.join(' · '));
         });
 
         document.getElementById('form-catalog').addEventListener('submit', function (e) {
           e.preventDefault();
+          blurActiveInput();
+
           const id = document.getElementById('cat-id').value;
           const name = document.getElementById('cat-name').value.trim();
           if (!name) return;
@@ -3876,6 +4096,7 @@
 
         document.getElementById('form-paste-json').addEventListener('submit', function (e) {
           e.preventDefault();
+          blurActiveInput();
           const txt = document.getElementById('input-paste-json').value.trim();
           if (!txt) return;
           closeModal('modal-paste-json');
@@ -3884,7 +4105,7 @@
       }
 
       // =========================================================
-      // 10. BOOTSTRAP
+      // 11. BOOTSTRAP
       // =========================================================
       function init() {
         const migrated = loadState();
@@ -3893,7 +4114,7 @@
         bindEvents();
         renderAll();
         if (migrated) {
-          setTimeout(function () { showToast('Данные перенесены в v3.2!'); }, 350);
+          setTimeout(function () { showToast('Данные перенесены в v3.3!'); }, 350);
         }
       }
 
